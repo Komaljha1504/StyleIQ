@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.2.0
+locust==2.47.0
+onnxscript==0.7.2
+ruff

@@ -1,0 +1,39 @@
+[project]
+name = "styleiq-backend"
+version = "0.1.0"
+description = "StyleIQ - AI-powered personal fashion intelligence and wardrobe optimisation API"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "no_db: test does not touch the database (skips table cleanup)",
+    "model: requires the FashionSigLIP weights (downloaded on first use)",
+    "onnx: requires the exported ONNX model (scripts/onnx_evaluate.py)",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:huggingface_hub.*",
+    "ignore::UserWarning:huggingface_hub.*",
+    "ignore::FutureWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "BLE", "SIM", "RUF"]
+ignore = ["S101", "RUF001", "RUF002", "RUF003", "S608", "B008", "RUF005"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S105", "S106", "S311", "E501"]
+"../loadtest/*" = ["S105", "S107", "S311"]
+"../scripts/*" = ["S311"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = true

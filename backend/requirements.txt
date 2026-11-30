@@ -1,0 +1,28 @@
+# Runtime dependencies (pinned to the versions used for development and testing).
+# Install CPU PyTorch first: pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+sqlalchemy==2.1.9
+psycopg[binary]==3.3.9
+alembic==1.20.1
+pgvector==0.5.1
+pydantic==2.14.4
+pydantic-settings==2.16.3
+email-validator==2.4.0
+pyjwt==2.15.1
+argon2-cffi==25.1.0
+cryptography==50.0.2
+python-multipart==0.0.34
+httpx==0.29.0
+redis==8.2.0
+numpy==2.5.4
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+scikit-learn==1.9.1
+open_clip_torch==4.2.2
+transformers==5.24.1
+onnx==1.23.2
+onnxruntime==1.32.0
+ortools==9.15.6755
+langgraph==1.2.24
+google-genai==3.6.1
