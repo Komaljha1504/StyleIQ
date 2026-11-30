@@ -47,9 +47,6 @@ purchase is worth it.
 * **Dashboard & analytics**: totals, category/colour/style distributions, most/never worn, recent items, wear and
   recommendation activity, acceptance rate, utility over time, budget insights. All computed from your own data.
 
-## Screenshots
-_Add screenshots here before publishing (landing, wardrobe, outfit card with score breakdown, gap analysis, budget
-optimiser, assistant)._ E.g. `docs/screenshots/outfits.png`.
 
 ## Technology stack
 | Layer | Technologies |
