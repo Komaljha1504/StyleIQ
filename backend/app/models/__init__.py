@@ -1,0 +1,63 @@
+"""ORM models. Importing this package registers every table on Base.metadata."""
+
+from app.models.base import EMBEDDING_DIM, Base
+from app.models.outfit import (
+                               CatalogProduct,
+                               ChatMessage,
+                               ChatSession,
+                               LlmUsage,
+                               OptimizationRun,
+                               Outfit,
+                               OutfitHistory,
+                               OutfitItem,
+                               PurchaseCandidate,
+                               PurchaseRecommendation,
+                               RecommendationEvent,
+                               SavedOutfit,
+                               UserFeedback,
+                               WardrobeGap,
+                               WardrobeInsight,
+)
+from app.models.user import BodyMeasurement, OccasionPreference, User, UserProfile
+from app.models.wardrobe import (
+                               AttributeCorrection,
+                               ClothingAttribute,
+                               ClothingEmbedding,
+                               ClothingImage,
+                               ClothingItem,
+                               ClothingItemColor,
+                               ClothingSubcategory,
+                               Job,
+)
+
+__all__ = [
+                               "EMBEDDING_DIM",
+                               "AttributeCorrection",
+                               "Base",
+                               "BodyMeasurement",
+                               "CatalogProduct",
+                               "ChatMessage",
+                               "ChatSession",
+                               "ClothingAttribute",
+                               "ClothingEmbedding",
+                               "ClothingImage",
+                               "ClothingItem",
+                               "ClothingItemColor",
+                               "ClothingSubcategory",
+                               "Job",
+                               "LlmUsage",
+                               "OccasionPreference",
+                               "OptimizationRun",
+                               "Outfit",
+                               "OutfitHistory",
+                               "OutfitItem",
+                               "PurchaseCandidate",
+                               "PurchaseRecommendation",
+                               "RecommendationEvent",
+                               "SavedOutfit",
+                               "User",
+                               "UserFeedback",
+                               "UserProfile",
+                               "WardrobeGap",
+                               "WardrobeInsight",
+]
