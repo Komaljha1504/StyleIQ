@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource/instrument-serif";
+@import "@fontsource/instrument-serif/400-italic.css";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;
+
+  --color-canvas: #f7f4ef;
+  --color-paper: #fdfcfa;
+  --color-ink: #1f1c18;
+  --color-ink-soft: #4a453e;
+  --color-muted: #8a8378;
+  --color-line: #e6e0d6;
+  --color-line-strong: #d4ccbf;
+  --color-sand: #efe9df;
+  --color-clay: #9a5b3f;
+  --color-clay-soft: #f2e4dc;
+  --color-sage: #5f6f52;
+  --color-sage-soft: #e6ebe0;
+  --color-danger: #a83a32;
+  --color-danger-soft: #f6e3e1;
+  --color-warn: #a6751c;
+  --color-warn-soft: #f6ecd8;
+
+  --radius-card: 10px;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-canvas text-ink font-sans;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background: var(--color-clay-soft);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-clay);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-[0.14em] text-muted;
+  }
+  .card {
+    @apply bg-paper border border-line rounded-[var(--radius-card)];
+  }
+  .fade-in {
+    animation: fade-in 320ms var(--ease-out-soft) both;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in {
+    animation: none;
+  }
+}
