@@ -1,0 +1,5 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,profile,RemoteDisconnected('Remote end closed connection without response'),1,2026-11-29T16:39:43Z,2026-11-29T16:39:43Z
+POST,outfits/recommendations,"ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)",2,2026-11-29T16:39:09Z,2026-11-29T16:39:43Z
+GET,wardrobe/list,RemoteDisconnected('Remote end closed connection without response'),2,2026-11-29T16:39:43Z,2026-11-29T16:39:44Z
+GET,profile,"ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)",1,2026-11-29T16:39:09Z,2026-11-29T16:39:09Z
